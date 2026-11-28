@@ -1,0 +1,1 @@
+{"created": "2026-11-28T17:31:11.710", "criteria": "cpe:2.3:a:net-snmp:net-snmp:*:*:*:*:*:*:*:*", "lastModified": "2026-11-28T17:31:11.710", "matchCriteriaId": "B96AEDB6-7CD1-4AE1-8205-7E8FBF0E5193", "status": "Active", "versionEndExcluding": "5.10.pre3", "versionStartIncluding": "5.10.pre1"}
