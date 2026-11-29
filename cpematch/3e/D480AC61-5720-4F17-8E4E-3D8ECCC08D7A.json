@@ -1,0 +1,1 @@
+{"created": "2026-11-29T07:20:09.260", "criteria": "cpe:2.3:a:camunda:camunda_7:*:*:*:*:*:*:*:*", "lastModified": "2026-11-29T07:20:09.260", "matchCriteriaId": "D480AC61-5720-4F17-8E4E-3D8ECCC08D7A", "status": "Active", "versionEndExcluding": "7.24.14", "versionStartIncluding": "7.24.0"}
