@@ -1,0 +1,1 @@
+{"created": "2026-11-29T11:15:36.493", "criteria": "cpe:2.3:a:pingidentity:pingauthorize:*:*:*:*:*:*:*:*", "lastModified": "2026-11-29T11:15:36.493", "matchCriteriaId": "9FE2D358-7D8D-4609-B15C-A586C6859855", "status": "Active", "versionEndExcluding": "11.0.0.4", "versionStartIncluding": "11.0"}
