@@ -1,1 +1,1 @@
-{"created": "2026-01-13T15:35:05.900", "criteria": "cpe:2.3:h:dell:pro_tower_qct1250:-:*:*:*:*:*:*:*", "lastModified": "2026-01-13T15:35:05.900", "matchCriteriaId": "808A8143-DE7B-45BA-BDCA-203CFD0B4279", "status": "Active"}
+{"created": "2026-01-13T15:35:05.900", "criteria": "cpe:2.3:h:dell:pro_tower_qct1250:-:*:*:*:*:*:*:*", "lastModified": "2026-11-30T20:12:41.963", "matchCriteriaId": "808A8143-DE7B-45BA-BDCA-203CFD0B4279", "matches": [{"cpeName": "cpe:2.3:h:dell:pro_tower_qct1250:-:*:*:*:*:*:*:*", "cpeNameId": "4A936914-895D-490C-A73C-C9C06CBE52CC"}], "status": "Active"}
