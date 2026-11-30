@@ -1,0 +1,1 @@
+{"created": "2026-11-29T23:25:18.467", "criteria": "cpe:2.3:a:http_message_signature_project:http_message_signature:*:*:*:*:*:*:*:*", "lastModified": "2026-11-29T23:25:18.467", "matchCriteriaId": "D0891D46-52F7-4B00-BD19-D26B458FBF03", "status": "Active", "versionEndExcluding": "0.1.1", "versionStartIncluding": "0.1.0"}
