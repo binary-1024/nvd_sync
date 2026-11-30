@@ -1,0 +1,1 @@
+{"created": "2026-11-30T09:31:35.070", "criteria": "cpe:2.3:a:codesys:control_for_linux_sl:*:*:*:*:*:*:*:*", "lastModified": "2026-11-30T09:31:35.070", "matchCriteriaId": "C4392B77-9EF5-4867-B188-3654470A659B", "status": "Active", "versionEndExcluding": "4.24.0.0", "versionStartIncluding": "4.21.0.0"}

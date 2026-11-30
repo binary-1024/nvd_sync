@@ -1,0 +1,1 @@
+{"created": "2026-11-30T09:31:35.070", "criteria": "cpe:2.3:a:codesys:control_for_linux_arm_sl:*:*:*:*:*:*:*:*", "lastModified": "2026-11-30T09:31:35.070", "matchCriteriaId": "E764DE32-3F41-459B-991B-0F9C8486BA23", "status": "Active", "versionEndExcluding": "4.24.0.0", "versionStartIncluding": "4.21.0.0"}
