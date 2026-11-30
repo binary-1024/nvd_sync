@@ -1,0 +1,1 @@
+{"created": "2026-11-30T22:55:56.503", "criteria": "cpe:2.3:a:konghq:kong_gateway:*:*:*:*:*:*:*:*", "lastModified": "2026-11-30T22:55:56.503", "matchCriteriaId": "23B4E228-2F59-4388-A444-2BF790BD6524", "status": "Active", "versionEndExcluding": "3.16.0.4", "versionStartIncluding": "3.16.0.0"}
