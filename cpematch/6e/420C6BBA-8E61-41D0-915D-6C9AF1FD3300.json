@@ -1,1 +1,1 @@
-{"created": "2026-09-02T04:41:44.750", "criteria": "cpe:2.3:a:geotools:geotools:35.0:*:*:*:*:*:*:*", "lastModified": "2026-11-30T18:53:23.843", "matchCriteriaId": "420C6BBA-8E61-41D0-915D-6C9AF1FD3300", "matches": [{"cpeName": "cpe:2.3:a:geotools:geotools:35.0:*:*:*:*:*:*:*", "cpeNameId": "1F86053A-8D3E-4287-B0A0-7EE42F7B2B54"}], "status": "Active"}
+{"created": "2026-09-02T04:41:44.750", "criteria": "cpe:2.3:a:geotools:geotools:35.0:*:*:*:*:*:*:*", "lastModified": "2026-11-30T19:11:06.747", "matchCriteriaId": "420C6BBA-8E61-41D0-915D-6C9AF1FD3300", "status": "Inactive"}
