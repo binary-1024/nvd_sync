@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-11-30T21:22:27.780", "created": "2026-11-30T21:22:27.780", "criteria": "cpe:2.3:a:rejetto:http_file_server:*:*:*:*:*:*:*:*", "lastModified": "2026-11-30T21:22:27.780", "matchCriteriaId": "0614AD61-1B12-4040-8DDB-CBE63F927126", "status": "Active", "versionEndExcluding": "3.2.1", "versionStartIncluding": "3.0.0"}
