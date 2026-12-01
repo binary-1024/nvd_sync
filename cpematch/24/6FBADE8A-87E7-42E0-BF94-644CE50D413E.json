@@ -1,0 +1,1 @@
+{"created": "2026-12-01T20:14:13.013", "criteria": "cpe:2.3:a:oracle:management_pack:*:*:*:*:*:goldengate:*:*", "lastModified": "2026-12-01T20:14:13.013", "matchCriteriaId": "6FBADE8A-87E7-42E0-BF94-644CE50D413E", "status": "Active", "versionEndIncluding": "13.5.2.0.6", "versionStartIncluding": "13.4.1.0.1"}
