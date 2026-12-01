@@ -1,0 +1,1 @@
+{"created": "2026-12-01T17:34:16.297", "criteria": "cpe:2.3:a:fasterxml:jackson-core:*:*:*:*:*:*:*:*", "lastModified": "2026-12-01T17:34:16.297", "matchCriteriaId": "D149063C-F04C-4FB2-B02E-0CA8CBA0A729", "status": "Active", "versionEndExcluding": "3.2.4", "versionStartIncluding": "3.2.0"}
