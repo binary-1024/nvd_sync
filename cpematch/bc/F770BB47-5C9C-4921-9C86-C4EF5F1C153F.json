@@ -1,0 +1,1 @@
+{"created": "2026-11-30T23:36:17.477", "criteria": "cpe:2.3:a:leandrocp:mdex:*:*:*:*:*:*:*:*", "lastModified": "2026-11-30T23:36:17.477", "matchCriteriaId": "F770BB47-5C9C-4921-9C86-C4EF5F1C153F", "status": "Active", "versionEndExcluding": "0.15.0", "versionStartIncluding": "0.14.3"}
