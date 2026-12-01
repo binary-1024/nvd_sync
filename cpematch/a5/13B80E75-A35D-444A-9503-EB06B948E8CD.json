@@ -1,0 +1,1 @@
+{"created": "2026-12-01T16:48:33.733", "criteria": "cpe:2.3:a:fasterxml:jackson-dataformat-avro:*:*:*:*:*:*:*:*", "lastModified": "2026-12-01T16:48:33.733", "matchCriteriaId": "13B80E75-A35D-444A-9503-EB06B948E8CD", "status": "Active", "versionEndExcluding": "2.21.8", "versionStartIncluding": "2.19.0"}
