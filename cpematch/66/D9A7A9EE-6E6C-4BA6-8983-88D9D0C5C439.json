@@ -1,0 +1,1 @@
+{"created": "2026-12-02T17:08:31.040", "criteria": "cpe:2.3:a:fastify:busboy:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T17:08:31.040", "matchCriteriaId": "D9A7A9EE-6E6C-4BA6-8983-88D9D0C5C439", "status": "Active", "versionEndExcluding": "3.2.7", "versionStartIncluding": "1.0.0"}
