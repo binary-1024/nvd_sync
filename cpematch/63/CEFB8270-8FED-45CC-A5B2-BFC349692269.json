@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-02T19:26:02.467", "created": "2026-12-02T19:26:02.467", "criteria": "cpe:2.3:a:watchguard:endpoint_security:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T19:26:02.467", "matchCriteriaId": "CEFB8270-8FED-45CC-A5B2-BFC349692269", "status": "Active", "versionEndExcluding": "8.00.26.00013", "versionStartIncluding": "0"}
