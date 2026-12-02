@@ -1,0 +1,1 @@
+{"created": "2026-12-02T21:25:11.003", "criteria": "cpe:2.3:a:kiali:kiali:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T21:25:11.003", "matchCriteriaId": "A86B0DE6-3605-4440-9A8A-AD83D6338345", "status": "Active", "versionEndExcluding": "2.27.7", "versionStartIncluding": "2.22.0"}
