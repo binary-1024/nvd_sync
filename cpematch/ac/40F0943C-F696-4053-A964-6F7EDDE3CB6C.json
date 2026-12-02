@@ -1,0 +1,1 @@
+{"created": "2026-12-02T18:57:25.373", "criteria": "cpe:2.3:a:amazon:lsp_codewhisperer:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T18:57:25.373", "matchCriteriaId": "40F0943C-F696-4053-A964-6F7EDDE3CB6C", "status": "Active", "versionEndExcluding": "0.0.123", "versionStartIncluding": "0.0.117"}

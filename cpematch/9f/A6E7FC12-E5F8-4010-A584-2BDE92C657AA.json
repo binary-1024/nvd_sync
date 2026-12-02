@@ -1,0 +1,1 @@
+{"created": "2026-12-02T18:57:25.373", "criteria": "cpe:2.3:a:amazon:language_servers:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T18:57:25.373", "matchCriteriaId": "A6E7FC12-E5F8-4010-A584-2BDE92C657AA", "status": "Active", "versionEndExcluding": "1.74.0", "versionStartIncluding": "1.69.0"}
