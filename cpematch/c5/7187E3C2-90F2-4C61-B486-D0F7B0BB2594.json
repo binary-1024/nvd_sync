@@ -1,1 +1,1 @@
-{"created": "2025-08-14T18:28:06.187", "criteria": "cpe:2.3:a:ibm:db2:4.7:-:*:*:-:*:*:*", "lastModified": "2025-08-14T18:28:06.187", "matchCriteriaId": "7187E3C2-90F2-4C61-B486-D0F7B0BB2594", "status": "Active"}
+{"created": "2025-08-14T18:28:06.187", "criteria": "cpe:2.3:a:ibm:db2:4.7:-:*:*:-:*:*:*", "lastModified": "2026-12-02T20:34:39.553", "matchCriteriaId": "7187E3C2-90F2-4C61-B486-D0F7B0BB2594", "matches": [{"cpeName": "cpe:2.3:a:ibm:db2:4.7:-:*:*:-:*:*:*", "cpeNameId": "53CCF237-5FEB-410F-8402-083CCEFC515F"}], "status": "Active"}
