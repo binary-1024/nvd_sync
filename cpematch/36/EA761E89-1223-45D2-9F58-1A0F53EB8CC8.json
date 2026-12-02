@@ -1,0 +1,1 @@
+{"created": "2026-12-02T22:53:20.657", "criteria": "cpe:2.3:a:elasticsearch:packetbeat:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T22:53:20.657", "matchCriteriaId": "EA761E89-1223-45D2-9F58-1A0F53EB8CC8", "status": "Active", "versionEndExcluding": "9.5.3", "versionStartIncluding": "9.5.0"}
