@@ -1,0 +1,1 @@
+{"created": "2026-12-02T16:56:06.870", "criteria": "cpe:2.3:a:apache:tinkerpop:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T16:56:06.870", "matchCriteriaId": "7DFB45A0-A96A-4F6F-8C3C-86960B01E239", "status": "Active", "versionEndExcluding": "3.8.2", "versionStartIncluding": "3.8.0"}

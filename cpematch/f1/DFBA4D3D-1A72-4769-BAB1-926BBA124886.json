@@ -1,0 +1,1 @@
+{"created": "2026-12-02T16:56:13.447", "criteria": "cpe:2.3:a:neo4j:apoc_extended:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T16:56:13.447", "matchCriteriaId": "DFBA4D3D-1A72-4769-BAB1-926BBA124886", "status": "Active", "versionEndExcluding": "5.26.5", "versionStartIncluding": "5.20.0"}

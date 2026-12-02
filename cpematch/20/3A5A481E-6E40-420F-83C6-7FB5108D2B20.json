@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-02T16:31:19.997", "created": "2026-12-02T16:31:19.997", "criteria": "cpe:2.3:a:oracle:capacity:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T16:31:19.997", "matchCriteriaId": "3A5A481E-6E40-420F-83C6-7FB5108D2B20", "status": "Active", "versionEndIncluding": "12.2.15", "versionStartIncluding": "12.2.3"}

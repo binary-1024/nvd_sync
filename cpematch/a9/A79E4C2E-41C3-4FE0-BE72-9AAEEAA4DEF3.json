@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-02T16:31:57.560", "created": "2026-12-02T16:31:57.560", "criteria": "cpe:2.3:a:oracle:contract_lifecycle_management_for_public_sector:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T16:31:57.560", "matchCriteriaId": "A79E4C2E-41C3-4FE0-BE72-9AAEEAA4DEF3", "status": "Active", "versionEndIncluding": "12.2.15", "versionStartIncluding": "12.2.3"}
