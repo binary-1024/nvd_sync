@@ -1,1 +1,1 @@
-{"created": "2026-12-01T21:04:17.950", "criteria": "cpe:2.3:a:broadcom:vmware_avi_load_balancer:32.1.3:-:*:*:*:*:*:*", "lastModified": "2026-12-01T21:04:17.950", "matchCriteriaId": "0C1528B6-C963-4224-A271-AF8CC30115BA", "status": "Active"}
+{"created": "2026-12-01T21:04:17.950", "criteria": "cpe:2.3:a:broadcom:vmware_avi_load_balancer:32.1.3:-:*:*:*:*:*:*", "lastModified": "2026-12-02T12:51:51.100", "matchCriteriaId": "0C1528B6-C963-4224-A271-AF8CC30115BA", "status": "Inactive"}
