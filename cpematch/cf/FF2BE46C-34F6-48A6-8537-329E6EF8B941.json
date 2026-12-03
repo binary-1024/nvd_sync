@@ -1,0 +1,1 @@
+{"created": "2026-12-03T18:03:45.540", "criteria": "cpe:2.3:a:apache:knox:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T18:03:45.540", "matchCriteriaId": "FF2BE46C-34F6-48A6-8537-329E6EF8B941", "status": "Active", "versionEndExcluding": "2.1.1", "versionStartIncluding": "1.6.0"}
