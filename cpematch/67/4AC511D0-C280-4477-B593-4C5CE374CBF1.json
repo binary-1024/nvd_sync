@@ -1,0 +1,1 @@
+{"created": "2026-12-02T23:24:19.023", "criteria": "cpe:2.3:a:ibm:security_verify_directory_integrator:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T23:24:19.023", "matchCriteriaId": "4AC511D0-C280-4477-B593-4C5CE374CBF1", "status": "Active", "versionEndIncluding": "11.0.0.1", "versionStartIncluding": "11.0.0.0"}

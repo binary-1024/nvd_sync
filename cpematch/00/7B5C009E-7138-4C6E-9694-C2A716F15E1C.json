@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-02T23:24:19.023", "created": "2026-12-02T23:24:19.023", "criteria": "cpe:2.3:a:ibm:security_directory_integrator:*:*:*:*:*:*:*:*", "lastModified": "2026-12-02T23:24:19.023", "matchCriteriaId": "7B5C009E-7138-4C6E-9694-C2A716F15E1C", "status": "Active", "versionEndIncluding": "7.2.0.15", "versionStartIncluding": "7.2.0.0"}
