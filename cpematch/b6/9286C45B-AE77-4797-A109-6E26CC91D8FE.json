@@ -1,0 +1,1 @@
+{"created": "2026-12-03T18:14:41.283", "criteria": "cpe:2.3:a:grafana:opensearch_datasource:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T18:14:41.283", "matchCriteriaId": "9286C45B-AE77-4797-A109-6E26CC91D8FE", "status": "Active", "versionEndExcluding": "2.34.7", "versionStartIncluding": "2.19.0"}

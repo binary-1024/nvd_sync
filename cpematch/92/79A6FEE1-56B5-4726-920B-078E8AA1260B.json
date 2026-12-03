@@ -1,0 +1,1 @@
+{"created": "2026-12-03T18:24:21.310", "criteria": "cpe:2.3:a:grafana:azure_managed_prometheus_datasource:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T18:24:21.310", "matchCriteriaId": "79A6FEE1-56B5-4726-920B-078E8AA1260B", "status": "Active", "versionEndExcluding": "1.0.11", "versionStartIncluding": "1.0.0"}

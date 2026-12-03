@@ -1,0 +1,1 @@
+{"created": "2026-12-03T18:24:38.783", "criteria": "cpe:2.3:a:grafana:amazon_managed_prometheus_datasource:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T18:24:38.783", "matchCriteriaId": "41F4EFFE-5DCF-4CB8-85CD-F2030BA8E745", "status": "Active", "versionEndIncluding": "1.0.5", "versionStartIncluding": "1.0.0"}

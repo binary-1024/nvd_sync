@@ -1,0 +1,1 @@
+{"created": "2026-12-03T18:36:35.670", "criteria": "cpe:2.3:o:trustedfirmware:trusted_firmware-m:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T18:36:35.670", "matchCriteriaId": "CDC5FCF7-B246-499A-8913-851482819B96", "status": "Active", "versionEndExcluding": "2.3.2", "versionStartIncluding": "2.2.0"}

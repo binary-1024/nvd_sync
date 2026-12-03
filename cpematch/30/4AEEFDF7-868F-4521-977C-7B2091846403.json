@@ -1,0 +1,1 @@
+{"created": "2026-12-03T18:18:04.337", "criteria": "cpe:2.3:a:microsoft:microsoft.data.sqlclient:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T18:18:04.337", "matchCriteriaId": "4AEEFDF7-868F-4521-977C-7B2091846403", "status": "Active", "versionEndIncluding": "7.0.3", "versionStartIncluding": "7.0"}
