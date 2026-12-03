@@ -1,0 +1,1 @@
+{"created": "2026-12-03T06:25:02.793", "criteria": "cpe:2.3:a:vmware:spring_cloud_kubernetes:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T06:25:02.793", "matchCriteriaId": "462F6D02-6B81-4CBD-B939-DAEB7FCD6BEA", "status": "Active", "versionEndExcluding": "3.3.5", "versionStartIncluding": "3.3.0"}

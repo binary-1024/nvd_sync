@@ -1,0 +1,1 @@
+{"created": "2026-12-03T06:24:06.003", "criteria": "cpe:2.3:a:vmware:spring_cloud_netflix:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T06:24:06.003", "matchCriteriaId": "A97E5180-0C85-415E-BE88-E84405A1EAD8", "status": "Active", "versionEndExcluding": "5.0.4", "versionStartIncluding": "5.0.0"}
