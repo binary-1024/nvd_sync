@@ -1,0 +1,1 @@
+{"created": "2026-12-03T01:33:47.843", "criteria": "cpe:2.3:a:pivotal_software:spring_ldap:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T01:33:47.843", "matchCriteriaId": "CDB501CE-FFFA-4E77-A442-457CE4DD1E6E", "status": "Active", "versionEndExcluding": "4.1.3", "versionStartIncluding": "4.1.0"}
