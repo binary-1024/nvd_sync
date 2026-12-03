@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-03T19:31:12.350", "created": "2026-12-03T19:31:12.350", "criteria": "cpe:2.3:a:microsoft:azure_devops_cli_extension_2.0:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T19:31:12.350", "matchCriteriaId": "D51F2BE2-5489-449C-AA82-A28443D7722C", "status": "Active", "versionEndExcluding": "1.0.7"}
