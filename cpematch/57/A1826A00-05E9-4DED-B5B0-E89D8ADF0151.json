@@ -1,0 +1,1 @@
+{"created": "2026-12-03T00:34:31.580", "criteria": "cpe:2.3:a:vmware:spring_cloud_vault:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T00:34:31.580", "matchCriteriaId": "A1826A00-05E9-4DED-B5B0-E89D8ADF0151", "status": "Active", "versionEndExcluding": "2.3.5", "versionStartIncluding": "2.3.0"}
