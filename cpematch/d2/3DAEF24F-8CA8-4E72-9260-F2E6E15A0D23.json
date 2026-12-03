@@ -1,0 +1,1 @@
+{"created": "2026-12-03T04:23:37.267", "criteria": "cpe:2.3:a:ibm:cognos_analytics_cartridge_for_ibm_cloud_pak_for_data:*:*:*:*:*:*:*:*", "lastModified": "2026-12-03T04:23:37.267", "matchCriteriaId": "3DAEF24F-8CA8-4E72-9260-F2E6E15A0D23", "status": "Active", "versionEndExcluding": "5.4.0 patch 10", "versionStartIncluding": "5.4.0 patch 9"}
