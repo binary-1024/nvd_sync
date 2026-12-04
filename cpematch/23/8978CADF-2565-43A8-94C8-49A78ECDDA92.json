@@ -1,0 +1,1 @@
+{"created": "2026-12-04T20:25:05.113", "criteria": "cpe:2.3:a:arista:terminattr:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T20:25:05.113", "matchCriteriaId": "8978CADF-2565-43A8-94C8-49A78ECDDA92", "status": "Active", "versionEndExcluding": "v1.37.0", "versionStartIncluding": "v1.36.0"}

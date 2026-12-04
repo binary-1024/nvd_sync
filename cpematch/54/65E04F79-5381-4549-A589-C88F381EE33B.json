@@ -1,0 +1,1 @@
+{"created": "2026-12-04T20:44:03.387", "criteria": "cpe:2.3:a:nvidia:ais_operator:*:*:*:*:*:kubernetes:*:*", "lastModified": "2026-12-04T20:44:03.387", "matchCriteriaId": "65E04F79-5381-4549-A589-C88F381EE33B", "status": "Active", "versionEndExcluding": "2.3.0"}
