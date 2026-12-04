@@ -1,0 +1,1 @@
+{"created": "2026-12-04T03:15:33.400", "criteria": "cpe:2.3:a:openstack:nova:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T03:15:33.400", "matchCriteriaId": "944A045A-AFE3-4A58-B4CC-D69528F83FD2", "status": "Active", "versionEndExcluding": "34.0.1", "versionStartIncluding": "34.0.0"}
