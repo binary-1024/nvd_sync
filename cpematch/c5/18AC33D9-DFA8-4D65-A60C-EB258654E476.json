@@ -1,0 +1,1 @@
+{"created": "2026-12-04T21:29:11.467", "criteria": "cpe:2.3:a:rabbitmq_project:amqp10_client:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T21:29:11.467", "matchCriteriaId": "18AC33D9-DFA8-4D65-A60C-EB258654E476", "status": "Active", "versionEndExcluding": "4.2.12", "versionStartIncluding": "4.2.0"}
