@@ -1,0 +1,1 @@
+{"created": "2026-12-04T15:28:16.923", "criteria": "cpe:2.3:a:microsoft:powershell_core:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T15:34:54.920", "matchCriteriaId": "5969A1F2-15A1-47FD-9A55-AE8BD3FBB2F4", "status": "Active", "versionEndExcluding": "7.6.10", "versionStartIncluding": "7.6"}
