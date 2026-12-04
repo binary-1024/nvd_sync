@@ -1,0 +1,1 @@
+{"created": "2026-12-04T12:34:22.293", "criteria": "cpe:2.3:a:pydantic:httpx2:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T12:34:22.293", "matchCriteriaId": "0A1DE24C-B368-43F0-B51B-BACC8DF42331", "status": "Active", "versionEndExcluding": "2.18.0", "versionStartIncluding": "2.6.0"}
