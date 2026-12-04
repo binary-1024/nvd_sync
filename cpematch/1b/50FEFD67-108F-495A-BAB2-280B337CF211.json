@@ -1,0 +1,1 @@
+{"created": "2026-12-04T02:34:47.117", "criteria": "cpe:2.3:a:veeam:agent_for_linux:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T02:34:47.117", "matchCriteriaId": "50FEFD67-108F-495A-BAB2-280B337CF211", "status": "Active", "versionEndExcluding": "13.1.2", "versionStartIncluding": "13.0"}
