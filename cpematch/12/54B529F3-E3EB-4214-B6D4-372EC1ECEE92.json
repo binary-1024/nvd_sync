@@ -1,1 +1,1 @@
-{"created": "2026-04-24T18:47:39.327", "criteria": "cpe:2.3:a:oracle:jdk:21.0.10:*:*:*:*:*:*:*", "lastModified": "2026-04-24T18:47:39.327", "matchCriteriaId": "54B529F3-E3EB-4214-B6D4-372EC1ECEE92", "status": "Active"}
+{"created": "2026-04-24T18:47:39.327", "criteria": "cpe:2.3:a:oracle:jdk:21.0.10:*:*:*:*:*:*:*", "lastModified": "2026-12-04T14:33:41.633", "matchCriteriaId": "54B529F3-E3EB-4214-B6D4-372EC1ECEE92", "matches": [{"cpeName": "cpe:2.3:a:oracle:jdk:21.0.10:*:*:*:*:*:*:*", "cpeNameId": "A958BF57-046C-48BF-8538-41EAEB0D0CB8"}], "status": "Active"}
