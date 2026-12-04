@@ -1,1 +1,1 @@
-{"created": "2026-11-25T19:18:25.937", "criteria": "cpe:2.3:a:sap:dmis:2020:*:*:*:*:*:*:*", "lastModified": "2026-11-25T19:18:25.937", "matchCriteriaId": "7F6A57AE-40E9-4BD0-AE3B-288FF3DEB0D3", "status": "Active"}
+{"created": "2026-11-25T19:18:25.937", "criteria": "cpe:2.3:a:sap:dmis:2020:*:*:*:*:*:*:*", "lastModified": "2026-12-04T16:14:34.370", "matchCriteriaId": "7F6A57AE-40E9-4BD0-AE3B-288FF3DEB0D3", "matches": [{"cpeName": "cpe:2.3:a:sap:dmis:2020:-:*:*:*:*:*:*", "cpeNameId": "498D4434-5CC4-443F-9B69-14FF5BBC64E9"}], "status": "Active"}
