@@ -1,0 +1,1 @@
+{"created": "2026-12-04T00:06:56.787", "criteria": "cpe:2.3:a:laravel:framework:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T00:06:56.787", "matchCriteriaId": "ADDEA0BE-E484-4892-B193-201EB4878299", "status": "Active", "versionEndExcluding": "13.24.0", "versionStartIncluding": "13.0.0"}
