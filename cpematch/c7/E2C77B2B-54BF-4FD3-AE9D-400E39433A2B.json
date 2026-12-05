@@ -1,0 +1,1 @@
+{"created": "2026-12-05T00:10:54.257", "criteria": "cpe:2.3:a:ossc-db:pg_hint_plan:*:*:*:*:*:*:*:*", "lastModified": "2026-12-05T00:10:54.257", "matchCriteriaId": "E2C77B2B-54BF-4FD3-AE9D-400E39433A2B", "status": "Active", "versionEndIncluding": "1.9.0", "versionStartIncluding": "0"}
