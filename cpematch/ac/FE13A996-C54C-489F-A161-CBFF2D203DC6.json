@@ -1,1 +1,1 @@
-{"cpeLastModified": "2026-12-04T16:53:39.413", "created": "2026-12-04T16:53:39.413", "criteria": "cpe:2.3:a:microsoft:windows_app:2.0.1489.0:*:*:*:*:windows:*:*", "lastModified": "2026-12-04T16:53:39.413", "matchCriteriaId": "FE13A996-C54C-489F-A161-CBFF2D203DC6", "status": "Active"}
+{"cpeLastModified": "2026-12-04T16:53:39.413", "created": "2026-12-04T16:53:39.413", "criteria": "cpe:2.3:a:microsoft:windows_app:2.0.1489.0:*:*:*:*:windows:*:*", "lastModified": "2026-12-05T03:00:00.443", "matchCriteriaId": "FE13A996-C54C-489F-A161-CBFF2D203DC6", "status": "Inactive"}
