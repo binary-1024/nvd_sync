@@ -1,0 +1,1 @@
+{"created": "2026-12-05T12:36:34.183", "criteria": "cpe:2.3:a:tigera:calico:*:*:*:*:*:*:*:*", "lastModified": "2026-12-05T12:36:34.183", "matchCriteriaId": "26031BB7-E1ED-432A-B547-12C20922696A", "status": "Active", "versionEndExcluding": "3.33.1", "versionStartIncluding": "3.33.0"}
