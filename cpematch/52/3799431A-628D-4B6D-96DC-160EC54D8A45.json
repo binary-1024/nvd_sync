@@ -1,0 +1,1 @@
+{"created": "2026-12-04T23:21:14.023", "criteria": "cpe:2.3:a:libp2p:kad-dht:*:*:*:*:*:*:*:*", "lastModified": "2026-12-04T23:21:14.023", "matchCriteriaId": "3799431A-628D-4B6D-96DC-160EC54D8A45", "status": "Active", "versionEndIncluding": "16.4.11", "versionStartIncluding": "0"}
