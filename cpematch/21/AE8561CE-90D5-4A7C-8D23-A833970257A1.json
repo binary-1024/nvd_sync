@@ -1,0 +1,1 @@
+{"created": "2026-12-05T03:39:04.543", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-chroma:*:*:*:*:*:*:*:*", "lastModified": "2026-12-05T03:39:04.543", "matchCriteriaId": "AE8561CE-90D5-4A7C-8D23-A833970257A1", "status": "Active", "versionEndExcluding": "1.19.4-beta29", "versionStartIncluding": "1.12.1-beta21"}

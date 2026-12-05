@@ -1,0 +1,1 @@
+{"created": "2026-12-05T03:39:04.543", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-mariadb:*:*:*:*:*:*:*:*", "lastModified": "2026-12-05T03:39:04.543", "matchCriteriaId": "C3FD896D-F282-421E-83EC-4CB64C77CEDB", "status": "Active", "versionEndExcluding": "1.11.12-beta19", "versionStartIncluding": "1.6.0-beta12"}

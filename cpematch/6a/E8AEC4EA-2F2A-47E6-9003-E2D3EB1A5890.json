@@ -1,0 +1,1 @@
+{"created": "2026-12-05T03:39:04.543", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-mongodb-atlas:*:*:*:*:*:*:*:*", "lastModified": "2026-12-05T03:39:04.543", "matchCriteriaId": "E8AEC4EA-2F2A-47E6-9003-E2D3EB1A5890", "status": "Active", "versionEndExcluding": "1.11.12-beta19", "versionStartIncluding": "1.6.0-beta12"}

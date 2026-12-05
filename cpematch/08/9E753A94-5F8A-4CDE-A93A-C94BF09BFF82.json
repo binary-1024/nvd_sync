@@ -1,0 +1,1 @@
+{"created": "2026-12-05T03:39:04.543", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-milvus-v2:*:*:*:*:*:*:*:*", "lastModified": "2026-12-05T03:39:04.543", "matchCriteriaId": "9E753A94-5F8A-4CDE-A93A-C94BF09BFF82", "status": "Active", "versionEndExcluding": "1.23.0-beta33", "versionStartIncluding": "1.20.0-beta30"}
