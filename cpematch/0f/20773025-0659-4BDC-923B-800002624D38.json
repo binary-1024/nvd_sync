@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-05T10:27:04.150", "created": "2026-12-05T10:27:04.150", "criteria": "cpe:2.3:a:nodejs:undici:*:*:*:*:*:*:*:*", "lastModified": "2026-12-05T10:27:04.150", "matchCriteriaId": "20773025-0659-4BDC-923B-800002624D38", "status": "Active", "versionEndExcluding": "8.14.1", "versionStartIncluding": "8.12.0"}
