@@ -1,0 +1,1 @@
+{"created": "2026-12-06T20:07:47.740", "criteria": "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*", "lastModified": "2026-12-06T20:07:47.740", "matchCriteriaId": "B457CACA-9735-4BD2-B173-8891A0D5767C", "status": "Active", "versionEndExcluding": "7.4", "versionStartIncluding": "7.3.7"}
