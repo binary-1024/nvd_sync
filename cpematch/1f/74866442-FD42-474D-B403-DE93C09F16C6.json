@@ -1,0 +1,1 @@
+{"created": "2026-12-07T15:12:02.617", "criteria": "cpe:2.3:a:mongodb:node.js_driver:*:*:*:*:*:mongodb:*:*", "lastModified": "2026-12-07T15:12:02.617", "matchCriteriaId": "74866442-FD42-474D-B403-DE93C09F16C6", "status": "Active", "versionEndExcluding": "7.8.0", "versionStartIncluding": "3.3.3"}

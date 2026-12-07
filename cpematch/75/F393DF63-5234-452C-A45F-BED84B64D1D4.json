@@ -1,0 +1,1 @@
+{"created": "2026-12-07T15:15:35.650", "criteria": "cpe:2.3:a:microsoft:microsoft.dotnet.hotreload.watch.aspire:*:*:*:*:*:.net:*:*", "lastModified": "2026-12-07T15:15:35.650", "matchCriteriaId": "F393DF63-5234-452C-A45F-BED84B64D1D4", "status": "Active", "versionEndIncluding": "11.0.100", "versionStartIncluding": "11.0.100"}
