@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-07T18:00:52.483", "created": "2026-12-07T18:00:52.483", "criteria": "cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilities:*:*:*:*:*:asp.net:*:*", "lastModified": "2026-12-07T18:00:52.483", "matchCriteriaId": "18F61503-8F2A-4D31-817A-3984CAE597BC", "status": "Active", "versionEndExcluding": "10.0.15", "versionStartIncluding": "10.0.0"}

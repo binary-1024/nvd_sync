@@ -1,1 +1,1 @@
-{"created": "2026-12-07T16:19:42.137", "criteria": "cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilitie:11.0.0:-:*:*:*:.net:*:*", "lastModified": "2026-12-07T16:19:42.137", "matchCriteriaId": "819CA345-FFE4-4190-8A76-E9FD7BF43CFF", "status": "Active"}
+{"created": "2026-12-07T16:19:42.137", "criteria": "cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilitie:11.0.0:-:*:*:*:.net:*:*", "lastModified": "2026-12-07T18:00:52.483", "matchCriteriaId": "819CA345-FFE4-4190-8A76-E9FD7BF43CFF", "status": "Inactive"}
