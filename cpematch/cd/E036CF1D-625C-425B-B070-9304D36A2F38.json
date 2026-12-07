@@ -1,0 +1,1 @@
+{"created": "2026-12-07T05:56:23.120", "criteria": "cpe:2.3:a:drupal:samlauth:*:*:*:*:*:*:*:*", "lastModified": "2026-12-07T05:56:23.120", "matchCriteriaId": "E036CF1D-625C-425B-B070-9304D36A2F38", "status": "Active", "versionEndExcluding": "3.16.0", "versionStartIncluding": "0.0.0"}
