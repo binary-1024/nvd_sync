@@ -1,0 +1,1 @@
+{"created": "2026-12-07T19:00:54.917", "criteria": "cpe:2.3:a:microsoft:microsoft.testplatform.cli:*:*:*:*:*:*:*:*", "lastModified": "2026-12-07T19:00:54.917", "matchCriteriaId": "478F1199-2E27-42F4-BC4D-68D564AEE26A", "status": "Active", "versionEndExcluding": "17.8.1", "versionStartIncluding": "17.4.0"}
