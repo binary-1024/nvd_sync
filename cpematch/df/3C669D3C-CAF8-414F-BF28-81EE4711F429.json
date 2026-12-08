@@ -1,0 +1,1 @@
+{"created": "2026-12-08T05:08:23.520", "criteria": "cpe:2.3:a:django-cms:django_cms:*:*:*:*:*:*:*:*", "lastModified": "2026-12-08T05:08:23.520", "matchCriteriaId": "3C669D3C-CAF8-414F-BF28-81EE4711F429", "status": "Active", "versionEndExcluding": "5.1.1", "versionStartIncluding": "5.1.0"}
