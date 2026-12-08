@@ -1,0 +1,1 @@
+{"created": "2026-12-08T08:16:23.920", "criteria": "cpe:2.3:a:hitachi:jp1\\/snmp_system_observer_agent_for_process:*:*:*:*:*:*:*:*", "lastModified": "2026-12-08T08:16:23.920", "matchCriteriaId": "46F00ADF-CBA4-4FC8-A2A4-33A48206240A", "status": "Active", "versionEndExcluding": "12-00-03", "versionStartIncluding": "11-00"}
