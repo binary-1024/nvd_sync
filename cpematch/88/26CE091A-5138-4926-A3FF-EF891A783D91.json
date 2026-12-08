@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-08T14:50:24.740", "created": "2026-12-08T14:50:24.740", "criteria": "cpe:2.3:a:trustedfirmware:mbed_tls:*:*:*:*:*:*:*:*", "lastModified": "2026-12-08T14:50:24.740", "matchCriteriaId": "26CE091A-5138-4926-A3FF-EF891A783D91", "status": "Inactive", "versionEndIncluding": "3.6.5", "versionStartIncluding": "2.19.0"}
