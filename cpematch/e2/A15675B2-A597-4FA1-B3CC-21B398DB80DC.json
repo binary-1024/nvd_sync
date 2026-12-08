@@ -1,0 +1,1 @@
+{"created": "2026-12-08T06:18:28.040", "criteria": "cpe:2.3:a:carbonphp_project:carbon:*:*:*:*:*:*:*:*", "lastModified": "2026-12-08T06:18:28.040", "matchCriteriaId": "A15675B2-A597-4FA1-B3CC-21B398DB80DC", "status": "Active", "versionEndExcluding": "3.15.2", "versionStartIncluding": "1.25.0"}
