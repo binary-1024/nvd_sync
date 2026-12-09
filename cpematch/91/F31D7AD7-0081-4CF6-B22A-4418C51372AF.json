@@ -1,0 +1,1 @@
+{"created": "2026-12-09T18:53:34.353", "criteria": "cpe:2.3:a:microsoft:microsoft.aspnetcore.identity.ui:*:*:*:*:*:.net:*:*", "lastModified": "2026-12-09T18:53:34.353", "matchCriteriaId": "F31D7AD7-0081-4CF6-B22A-4418C51372AF", "status": "Active", "versionEndExcluding": "9.0.21", "versionStartIncluding": "9.0.0"}
