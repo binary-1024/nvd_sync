@@ -1,0 +1,1 @@
+{"created": "2026-12-10T14:53:28.543", "criteria": "cpe:2.3:a:mattermost:mattermost_server:*:*:*:*:*:*:*:*", "lastModified": "2026-12-10T14:53:28.543", "matchCriteriaId": "FD641427-8071-4EEC-A6D4-7AFAD0EC36B7", "status": "Active", "versionEndExcluding": "11.11.1", "versionStartExcluding": "11.11.0"}

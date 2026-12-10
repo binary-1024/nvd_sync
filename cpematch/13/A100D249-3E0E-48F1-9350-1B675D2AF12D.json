@@ -1,1 +1,1 @@
-{"created": "2026-12-04T17:27:24.827", "criteria": "cpe:2.3:o:cisco:nx-os:10.2(9):*:*:*:*:*:*:*", "lastModified": "2026-12-04T17:27:24.827", "matchCriteriaId": "A100D249-3E0E-48F1-9350-1B675D2AF12D", "status": "Active"}
+{"created": "2026-12-04T17:27:24.827", "criteria": "cpe:2.3:o:cisco:nx-os:10.2(9):*:*:*:*:*:*:*", "lastModified": "2026-12-10T14:57:32.360", "matchCriteriaId": "A100D249-3E0E-48F1-9350-1B675D2AF12D", "matches": [{"cpeName": "cpe:2.3:o:cisco:nx-os:10.2\\(9\\):*:*:*:*:*:*:*", "cpeNameId": "0218DB6C-28F2-44FC-B79C-04E9E15B6BF2"}], "status": "Active"}
