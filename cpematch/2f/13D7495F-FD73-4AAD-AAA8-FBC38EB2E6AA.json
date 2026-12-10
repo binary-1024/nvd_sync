@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-10T17:40:20.137", "created": "2026-12-10T17:40:20.137", "criteria": "cpe:2.3:a:fortinet:fortimanager:*:*:*:*:*:*:*:*", "lastModified": "2026-12-10T17:40:20.137", "matchCriteriaId": "13D7495F-FD73-4AAD-AAA8-FBC38EB2E6AA", "status": "Active", "versionEndExcluding": "8.0.3", "versionStartIncluding": "8.0.1"}

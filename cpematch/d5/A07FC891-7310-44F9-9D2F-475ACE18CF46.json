@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-10T17:27:04.960", "created": "2026-12-10T17:27:04.960", "criteria": "cpe:2.3:a:fortinet:fortianalyzer:*:*:*:*:*:*:*:*", "lastModified": "2026-12-10T17:39:41.040", "matchCriteriaId": "A07FC891-7310-44F9-9D2F-475ACE18CF46", "status": "Inactive", "versionEndExcluding": "7.6.9", "versionStartIncluding": "7.6.0"}

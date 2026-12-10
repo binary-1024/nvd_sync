@@ -1,0 +1,1 @@
+{"created": "2026-12-10T17:19:15.937", "criteria": "cpe:2.3:a:mongodb:jdbc_driver:*:*:*:*:*:*:*:*", "lastModified": "2026-12-10T17:19:15.937", "matchCriteriaId": "C191E970-E079-4EE3-B3DB-596DDDB2845E", "status": "Active", "versionEndExcluding": "4.0.1", "versionStartIncluding": "2.1.2"}
