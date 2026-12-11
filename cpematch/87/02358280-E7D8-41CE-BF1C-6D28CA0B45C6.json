@@ -1,0 +1,1 @@
+{"created": "2026-12-11T16:17:11.460", "criteria": "cpe:2.3:a:paloaltonetworks:idira_pam_self_hosted_digital_vault:*:*:*:*:*:*:*:*", "lastModified": "2026-12-11T16:17:11.460", "matchCriteriaId": "02358280-E7D8-41CE-BF1C-6D28CA0B45C6", "status": "Active", "versionEndExcluding": "14.0.14", "versionStartIncluding": "14.0.0"}

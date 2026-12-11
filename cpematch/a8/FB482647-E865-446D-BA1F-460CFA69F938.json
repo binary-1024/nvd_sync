@@ -1,0 +1,1 @@
+{"created": "2026-12-11T16:19:08.700", "criteria": "cpe:2.3:a:paloaltonetworks:idira_pam_self_hosted_privileged_session_manager_psm:*:*:*:*:*:*:*:*", "lastModified": "2026-12-11T16:19:08.700", "matchCriteriaId": "FB482647-E865-446D-BA1F-460CFA69F938", "status": "Active", "versionEndExcluding": "15.2.3", "versionStartIncluding": "15.2.0"}

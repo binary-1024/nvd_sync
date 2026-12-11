@@ -1,0 +1,1 @@
+{"created": "2026-12-11T16:22:33.270", "criteria": "cpe:2.3:a:paloaltonetworks:idira_pam_self_hosted_password_vault_web_access_deployment_automation:*:*:*:*:*:*:*:*", "lastModified": "2026-12-11T16:22:33.270", "matchCriteriaId": "586D4735-655A-4B9F-A845-F2A5D74E5E49", "status": "Active", "versionEndExcluding": "14.2.9", "versionStartIncluding": "14.2.0"}
