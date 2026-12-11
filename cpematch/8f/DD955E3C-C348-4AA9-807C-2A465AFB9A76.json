@@ -1,0 +1,1 @@
+{"created": "2026-12-11T15:25:09.730", "criteria": "cpe:2.3:a:paloaltonetworks:idira_secrets_manager:*:*:*:*:*:*:*:*", "lastModified": "2026-12-11T15:25:09.730", "matchCriteriaId": "DD955E3C-C348-4AA9-807C-2A465AFB9A76", "status": "Active", "versionEndExcluding": "15.2.1", "versionStartIncluding": "15.2.0"}
