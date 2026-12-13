@@ -1,0 +1,1 @@
+{"created": "2026-12-13T22:50:05.443", "criteria": "cpe:2.3:a:microsoft:defender_for_identity:*:*:*:*:*:*:*:*", "lastModified": "2026-12-13T22:50:05.443", "matchCriteriaId": "508BE155-6B45-4D7A-BEB0-160E1AD17AE1", "status": "Active", "versionEndExcluding": "2.255.19347.63719", "versionStartIncluding": "1.0.0"}
