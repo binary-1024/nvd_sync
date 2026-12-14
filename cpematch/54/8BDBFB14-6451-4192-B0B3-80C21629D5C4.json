@@ -1,1 +1,1 @@
-{"created": "2025-06-06T17:28:47.367", "criteria": "cpe:2.3:a:olajowon:loggrove:1.0:*:*:*:*:*:*:*", "lastModified": "2025-06-06T17:28:47.367", "matchCriteriaId": "8BDBFB14-6451-4192-B0B3-80C21629D5C4", "status": "Active"}
+{"created": "2025-06-06T17:28:47.367", "criteria": "cpe:2.3:a:olajowon:loggrove:1.0:*:*:*:*:*:*:*", "lastModified": "2026-12-14T16:21:42.707", "matchCriteriaId": "8BDBFB14-6451-4192-B0B3-80C21629D5C4", "matches": [{"cpeName": "cpe:2.3:a:olajowon:loggrove:1.0:*:*:*:*:*:*:*", "cpeNameId": "D43A0CFB-5BA5-4D57-ADA7-0BEA71243414"}], "status": "Active"}
