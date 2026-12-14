@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-14T18:50:35.153", "created": "2026-12-14T18:50:35.153", "criteria": "cpe:2.3:a:paloaltonetworks:microsoft_teams:*:*:*:*:*:cortex_xsiam:*:*", "lastModified": "2026-12-14T18:50:35.153", "matchCriteriaId": "BFC88B7F-67F2-4AB0-A5BB-AEB98A622CE9", "status": "Active", "versionEndExcluding": "1.5.52", "versionStartIncluding": "1.5.0"}
