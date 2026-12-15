@@ -1,0 +1,1 @@
+{"created": "2026-12-15T09:42:51.193", "criteria": "cpe:2.3:a:microsoft:aspnetcore.mvc.newtonsoftjson:*:*:*:*:*:*:*:*", "lastModified": "2026-12-15T09:42:51.193", "matchCriteriaId": "C8D6DD3A-168F-4F30-801F-8585851823D3", "status": "Active", "versionEndExcluding": "10.0.16", "versionStartIncluding": "1.0.0"}
