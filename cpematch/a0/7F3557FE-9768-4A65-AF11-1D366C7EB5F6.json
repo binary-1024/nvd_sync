@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-15T18:31:23.997", "created": "2026-12-15T18:31:23.997", "criteria": "cpe:2.3:a:microsoft:identity_web:*:*:*:*:*:.net:*:*", "lastModified": "2026-12-15T18:31:23.997", "matchCriteriaId": "7F3557FE-9768-4A65-AF11-1D366C7EB5F6", "status": "Active", "versionEndExcluding": "3.16.0", "versionStartIncluding": "3.0.0"}
