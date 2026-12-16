@@ -1,0 +1,1 @@
+{"created": "2026-12-16T08:13:45.540", "criteria": "cpe:2.3:a:microsoft:teams_sdk:*:*:*:*:*:*:*:*", "lastModified": "2026-12-16T08:13:45.540", "matchCriteriaId": "D4EE9766-5B23-4C58-A9E1-C069659E138F", "status": "Active", "versionEndExcluding": "1.7.5", "versionStartIncluding": "1.0.0"}
