@@ -1,0 +1,1 @@
+{"created": "2026-12-16T13:27:54.070", "criteria": "cpe:2.3:a:microsoft:azure.storage.blobs:*:*:*:*:*:.net:*:*", "lastModified": "2026-12-16T13:27:54.070", "matchCriteriaId": "338F6BC5-7E9C-4280-9AD6-F8B0EFB1C1EE", "status": "Active", "versionEndExcluding": "12.29.2"}
