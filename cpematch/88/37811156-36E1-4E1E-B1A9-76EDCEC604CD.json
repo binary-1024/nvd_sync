@@ -1,1 +1,1 @@
-{"created": "2025-06-04T14:32:56.587", "criteria": "cpe:2.3:a:huocms:huocms:3.5.1:*:*:*:*:*:*:*", "lastModified": "2025-06-04T14:32:56.587", "matchCriteriaId": "37811156-36E1-4E1E-B1A9-76EDCEC604CD", "status": "Active"}
+{"created": "2025-06-04T14:32:56.587", "criteria": "cpe:2.3:a:huocms:huocms:3.5.1:*:*:*:*:*:*:*", "lastModified": "2026-12-17T19:19:03.710", "matchCriteriaId": "37811156-36E1-4E1E-B1A9-76EDCEC604CD", "matches": [{"cpeName": "cpe:2.3:a:huocms:huocms:3.5.1:*:*:*:*:*:*:*", "cpeNameId": "795D733F-BC3B-41AA-868F-7C2D7C6EE0F5"}], "status": "Active"}
