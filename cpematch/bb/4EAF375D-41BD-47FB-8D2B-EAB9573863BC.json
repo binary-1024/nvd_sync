@@ -1,1 +1,1 @@
-{"created": "2026-03-10T18:32:18.510", "criteria": "cpe:2.3:a:html-js:doracms:-:*:*:*:*:*:*:*", "lastModified": "2026-03-10T18:32:18.510", "matchCriteriaId": "4EAF375D-41BD-47FB-8D2B-EAB9573863BC", "status": "Active"}
+{"created": "2026-03-10T18:32:18.510", "criteria": "cpe:2.3:a:html-js:doracms:-:*:*:*:*:*:*:*", "lastModified": "2026-12-17T02:33:33.990", "matchCriteriaId": "4EAF375D-41BD-47FB-8D2B-EAB9573863BC", "matches": [{"cpeName": "cpe:2.3:a:html-js:doracms:-:*:*:*:*:*:*:*", "cpeNameId": "63EF11E3-91B0-418D-A8B2-9ACB8FAA610A"}], "status": "Active"}
