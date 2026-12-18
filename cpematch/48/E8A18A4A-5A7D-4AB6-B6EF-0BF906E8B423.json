@@ -1,1 +1,1 @@
-{"created": "2026-12-17T18:50:09.233", "criteria": "cpe:2.3:a:xmbforum2:xmb:1.9.12.06:*:*:*:*:*:*:*", "lastModified": "2026-12-17T18:50:09.233", "matchCriteriaId": "E8A18A4A-5A7D-4AB6-B6EF-0BF906E8B423", "status": "Active"}
+{"created": "2026-12-17T18:50:09.233", "criteria": "cpe:2.3:a:xmbforum2:xmb:1.9.12.06:*:*:*:*:*:*:*", "lastModified": "2026-12-18T18:56:49.363", "matchCriteriaId": "E8A18A4A-5A7D-4AB6-B6EF-0BF906E8B423", "matches": [{"cpeName": "cpe:2.3:a:xmbforum2:xmb:1.9.12.06:*:*:*:*:*:*:*", "cpeNameId": "58370FCC-9CCD-4659-B98C-AD022B76E168"}], "status": "Active"}
