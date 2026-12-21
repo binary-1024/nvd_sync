@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-21T18:27:42.370", "created": "2026-12-21T18:27:42.370", "criteria": "cpe:2.3:a:hpe:central:*:*:*:*:on-premises:*:*:*", "lastModified": "2026-12-21T18:27:42.370", "matchCriteriaId": "1EA7952C-68D7-4B5D-91CD-6FCA64F0CC5F", "status": "Active", "versionEndExcluding": "2.5.8.13", "versionStartIncluding": "2.5.8.0"}
