@@ -1,0 +1,1 @@
+{"created": "2026-12-23T17:09:21.640", "criteria": "cpe:2.3:a:apollographql:apollo_router:*:*:*:*:*:*:*:*", "lastModified": "2026-12-23T17:09:21.640", "matchCriteriaId": "96B2A02E-4C94-420C-9665-7F7734D5D2FA", "status": "Active", "versionEndExcluding": "2.16.1", "versionStartIncluding": "2.11.0"}
