@@ -1,0 +1,1 @@
+{"created": "2026-12-23T18:48:58.143", "criteria": "cpe:2.3:a:broadcom:tcpreplay:*:*:*:*:*:*:*:*", "lastModified": "2026-12-23T18:48:58.143", "matchCriteriaId": "049EA0A0-8B4B-4B7E-A41B-09DE8C13C64D", "status": "Active", "versionEndExcluding": "4.6.0-beta2", "versionStartIncluding": "4.6.0-beta1"}

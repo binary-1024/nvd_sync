@@ -1,0 +1,1 @@
+{"created": "2026-12-23T18:14:02.767", "criteria": "cpe:2.3:a:forgerock:directory_services:*:*:*:*:*:*:*:*", "lastModified": "2026-12-23T18:14:02.767", "matchCriteriaId": "BE0CC8D3-C82E-472C-A7A9-9079EF4D282B", "status": "Active", "versionEndExcluding": "5.2.0", "versionStartIncluding": "5.1.2"}

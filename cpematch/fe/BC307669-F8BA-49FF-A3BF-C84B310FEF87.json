@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-23T18:12:12.910", "created": "2026-12-23T18:12:12.910", "criteria": "cpe:2.3:a:openidentityplatform:openam:*:*:*:*:*:*:*:*", "lastModified": "2026-12-23T18:12:12.910", "matchCriteriaId": "BC307669-F8BA-49FF-A3BF-C84B310FEF87", "status": "Active", "versionEndExcluding": "16.1.3", "versionStartIncluding": "16.1.2"}
