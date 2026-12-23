@@ -1,0 +1,1 @@
+{"created": "2026-12-23T20:26:01.413", "criteria": "cpe:2.3:a:eclipse:vertx-pg-client:*:*:*:*:*:*:*:*", "lastModified": "2026-12-23T20:26:01.413", "matchCriteriaId": "B0FBE638-EB5B-4B77-A7C5-1B78D023D95D", "status": "Active", "versionEndExcluding": "4.5.35", "versionStartIncluding": "4.0.0"}

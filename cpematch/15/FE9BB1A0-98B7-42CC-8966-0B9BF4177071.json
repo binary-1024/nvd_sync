@@ -1,0 +1,1 @@
+{"created": "2026-12-23T20:27:18.530", "criteria": "cpe:2.3:a:eclipse:vert.x_json_schema:*:*:*:*:*:*:*:*", "lastModified": "2026-12-23T20:27:18.530", "matchCriteriaId": "FE9BB1A0-98B7-42CC-8966-0B9BF4177071", "status": "Active", "versionEndExcluding": "5.1.10", "versionStartIncluding": "5.0.0"}
