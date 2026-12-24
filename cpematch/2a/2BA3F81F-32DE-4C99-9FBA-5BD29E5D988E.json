@@ -1,0 +1,1 @@
+{"created": "2026-12-24T04:38:47.560", "criteria": "cpe:2.3:a:samba:samba:*:*:*:*:*:*:*:*", "lastModified": "2026-12-24T04:38:47.560", "matchCriteriaId": "2BA3F81F-32DE-4C99-9FBA-5BD29E5D988E", "status": "Active", "versionEndExcluding": "4.25.3", "versionStartIncluding": "4.25.0"}
