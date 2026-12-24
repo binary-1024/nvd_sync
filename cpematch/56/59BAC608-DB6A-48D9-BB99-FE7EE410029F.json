@@ -1,0 +1,1 @@
+{"created": "2026-12-24T10:07:20.513", "criteria": "cpe:2.3:a:apache:druid:*:*:*:*:*:*:*:*", "lastModified": "2026-12-24T10:07:20.513", "matchCriteriaId": "59BAC608-DB6A-48D9-BB99-FE7EE410029F", "status": "Active", "versionEndExcluding": "39.0.0", "versionStartIncluding": "37.0.0"}
