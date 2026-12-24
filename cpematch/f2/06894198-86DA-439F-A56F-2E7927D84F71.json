@@ -1,0 +1,1 @@
+{"created": "2026-12-24T17:40:38.653", "criteria": "cpe:2.3:a:haxx:curl:*:*:*:*:*:wolfssl:*:*", "lastModified": "2026-12-24T17:40:38.653", "matchCriteriaId": "06894198-86DA-439F-A56F-2E7927D84F71", "status": "Active", "versionEndExcluding": "8.16.3", "versionStartIncluding": "8.15.0"}
