@@ -1,0 +1,1 @@
+{"created": "2026-12-24T06:23:39.247", "criteria": "cpe:2.3:a:tibco:spotfire_on_kubernetes:*:*:*:*:*:*:*:*", "lastModified": "2026-12-24T06:23:39.247", "matchCriteriaId": "01DC81BD-52AC-4AFC-9418-CAAC7B3317F4", "status": "Active", "versionEndExcluding": "4.3.0"}
