@@ -1,0 +1,1 @@
+{"created": "2026-12-24T01:02:03.160", "criteria": "cpe:2.3:o:ibm:powervm_hypervisor:*:*:*:*:*:*:*:*", "lastModified": "2026-12-24T01:02:03.160", "matchCriteriaId": "2990B93E-A1D7-4075-AF04-987E374F3A6C", "status": "Active", "versionEndExcluding": "fw1120.03", "versionStartIncluding": "fw1120.00"}
