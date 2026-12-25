@@ -1,0 +1,1 @@
+{"created": "2026-12-25T16:05:26.140", "criteria": "cpe:2.3:a:grafana:datadog_datasource_plugin:*:*:*:*:*:*:*:*", "lastModified": "2026-12-25T16:05:26.140", "matchCriteriaId": "91B7660F-B3D2-48C6-935A-ED815D69C647", "status": "Active", "versionEndExcluding": "3.17.12", "versionStartIncluding": "3.14.0"}
