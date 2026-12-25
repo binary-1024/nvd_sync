@@ -1,0 +1,1 @@
+{"created": "2026-12-25T17:30:47.910", "criteria": "cpe:2.3:a:konghq:kong_mesh:*:*:*:*:*:*:*:*", "lastModified": "2026-12-25T17:30:47.910", "matchCriteriaId": "A43863D3-89B1-4839-B2C5-ABBEED8F0C14", "status": "Active", "versionEndExcluding": "2.11.20", "versionStartIncluding": "2.11.0"}

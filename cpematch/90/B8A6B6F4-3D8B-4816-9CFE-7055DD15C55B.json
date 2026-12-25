@@ -1,0 +1,1 @@
+{"created": "2026-12-25T17:31:01.350", "criteria": "cpe:2.3:a:konghq:kong:*:*:*:*:*:*:*:*", "lastModified": "2026-12-25T17:31:01.350", "matchCriteriaId": "B8A6B6F4-3D8B-4816-9CFE-7055DD15C55B", "status": "Active", "versionEndExcluding": "2.11.19", "versionStartIncluding": "2.11.0"}
