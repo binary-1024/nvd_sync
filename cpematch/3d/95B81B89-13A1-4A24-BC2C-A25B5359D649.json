@@ -1,0 +1,1 @@
+{"created": "2026-12-25T07:27:22.367", "criteria": "cpe:2.3:a:apache:spamassassin:*:*:*:*:*:*:*:*", "lastModified": "2026-12-25T07:27:22.367", "matchCriteriaId": "95B81B89-13A1-4A24-BC2C-A25B5359D649", "status": "Active", "versionEndExcluding": "4.0.3", "versionStartIncluding": "4.0.2"}
