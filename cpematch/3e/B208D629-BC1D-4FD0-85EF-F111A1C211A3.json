@@ -1,0 +1,1 @@
+{"created": "2026-12-25T21:52:08.457", "criteria": "cpe:2.3:a:cpan:time_zone:*:*:*:*:*:*:*:*", "lastModified": "2026-12-25T21:52:08.457", "matchCriteriaId": "B208D629-BC1D-4FD0-85EF-F111A1C211A3", "status": "Active", "versionEndExcluding": "2.36", "versionStartIncluding": "2.34_02"}
