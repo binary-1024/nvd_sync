@@ -1,0 +1,1 @@
+{"created": "2026-12-25T12:19:16.810", "criteria": "cpe:2.3:a:node-fetch_project:node-fetch:*:*:*:*:*:*:*:*", "lastModified": "2026-12-25T12:19:16.810", "matchCriteriaId": "04748624-944B-4523-A333-DDCC258E8C75", "status": "Active", "versionEndIncluding": "4.0.0-beta.4", "versionStartIncluding": "4.0.0-beta.1"}
