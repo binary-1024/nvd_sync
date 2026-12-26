@@ -1,0 +1,1 @@
+{"created": "2026-12-26T19:44:53.250", "criteria": "cpe:2.3:a:solarwinds:observability_self-hosted:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T19:44:53.250", "matchCriteriaId": "282D7DCD-4049-40F2-A753-9BA7DAFCDE31", "status": "Active", "versionEndIncluding": "5.3.0", "versionStartIncluding": "4.2.0"}
