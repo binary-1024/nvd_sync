@@ -1,0 +1,1 @@
+{"created": "2026-12-26T15:14:26.433", "criteria": "cpe:2.3:a:kubernetes:kube-controller-manager:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T15:14:26.433", "matchCriteriaId": "A8533F7F-A4E4-4D14-9A75-B3334A1D4669", "status": "Active", "versionEndExcluding": "1.37.4", "versionStartIncluding": "1.37.0"}
