@@ -1,0 +1,1 @@
+{"created": "2026-12-26T03:49:10.597", "criteria": "cpe:2.3:a:kubernetes:kube-apiserver:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T03:49:10.597", "matchCriteriaId": "2EFFDDF1-CCB6-4A16-BDBF-FCC55F028B6F", "status": "Active", "versionEndExcluding": "1.37.4", "versionStartIncluding": "1.37.0"}

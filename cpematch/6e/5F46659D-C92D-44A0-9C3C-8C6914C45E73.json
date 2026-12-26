@@ -1,0 +1,1 @@
+{"created": "2026-12-26T03:49:10.597", "criteria": "cpe:2.3:a:kubernetes:client-go:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T03:49:10.597", "matchCriteriaId": "5F46659D-C92D-44A0-9C3C-8C6914C45E73", "status": "Active", "versionEndExcluding": "0.36.8", "versionStartIncluding": "0.36.0"}
