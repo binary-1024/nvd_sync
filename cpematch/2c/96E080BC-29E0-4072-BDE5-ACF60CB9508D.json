@@ -1,0 +1,1 @@
+{"created": "2026-12-26T11:43:39.313", "criteria": "cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T11:43:39.313", "matchCriteriaId": "96E080BC-29E0-4072-BDE5-ACF60CB9508D", "status": "Active", "versionEndExcluding": "5.0.1", "versionStartIncluding": "5.0.0"}

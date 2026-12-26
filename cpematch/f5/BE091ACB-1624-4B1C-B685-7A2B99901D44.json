@@ -1,0 +1,1 @@
+{"created": "2026-12-26T11:37:11.630", "criteria": "cpe:2.3:a:lfprojects:valkey:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T11:37:11.630", "matchCriteriaId": "BE091ACB-1624-4B1C-B685-7A2B99901D44", "status": "Active", "versionEndExcluding": "9.2.2", "versionStartIncluding": "9.2.0-rc1"}
