@@ -1,0 +1,1 @@
+{"created": "2026-12-26T02:32:30.550", "criteria": "cpe:2.3:a:posit:shiny_for_python:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T02:32:30.550", "matchCriteriaId": "7D25CF07-B625-4B54-9E9C-9F97891DD3B5", "status": "Active", "versionEndExcluding": "1.10.0", "versionStartIncluding": "0.2.1"}

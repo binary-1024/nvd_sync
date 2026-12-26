@@ -1,0 +1,1 @@
+{"created": "2026-12-26T02:09:14.463", "criteria": "cpe:2.3:a:django-import-export_project:django-import-export:*:*:*:*:*:*:*:*", "lastModified": "2026-12-26T02:09:14.463", "matchCriteriaId": "28281282-5E03-4549-B43D-928E2DBEE7B6", "status": "Active", "versionEndExcluding": "4.4.3", "versionStartIncluding": "2.7.0"}
