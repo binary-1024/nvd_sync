@@ -1,0 +1,1 @@
+{"created": "2026-12-27T21:36:44.840", "criteria": "cpe:2.3:a:ibm:netezza:*:*:*:*:*:*:*:*", "lastModified": "2026-12-27T21:36:44.840", "matchCriteriaId": "C8EBCF63-0A94-4052-9144-2BB1748FB090", "status": "Active", "versionEndIncluding": "1.0.2.0 sp04", "versionStartIncluding": "1.0.0.0"}
