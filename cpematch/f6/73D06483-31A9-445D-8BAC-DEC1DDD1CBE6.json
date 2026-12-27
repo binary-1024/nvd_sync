@@ -1,0 +1,1 @@
+{"created": "2026-12-27T16:30:56.007", "criteria": "cpe:2.3:a:mcu_tools:mcuboot:*:*:*:*:*:*:*:*", "lastModified": "2026-12-27T16:30:56.007", "matchCriteriaId": "73D06483-31A9-445D-8BAC-DEC1DDD1CBE6", "status": "Active", "versionEndExcluding": "2.5.0", "versionStartIncluding": "2.2.0"}
