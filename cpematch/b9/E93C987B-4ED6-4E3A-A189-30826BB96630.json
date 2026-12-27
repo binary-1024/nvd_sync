@@ -1,0 +1,1 @@
+{"created": "2026-12-27T19:44:53.577", "criteria": "cpe:2.3:a:erlang:erlang\\/otp:*:*:*:*:*:*:*:*", "lastModified": "2026-12-27T19:44:53.577", "matchCriteriaId": "E93C987B-4ED6-4E3A-A189-30826BB96630", "status": "Active", "versionEndExcluding": "16.4.0.9", "versionStartIncluding": "16.0"}
