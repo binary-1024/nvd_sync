@@ -1,0 +1,1 @@
+{"created": "2026-12-27T06:02:33.380", "criteria": "cpe:2.3:a:oracle:database:*:*:*:*:*:*:*:*", "lastModified": "2026-12-27T06:02:33.380", "matchCriteriaId": "855591BB-7766-4705-9A02-8506F5B27ADF", "status": "Active", "versionEndIncluding": "26ai", "versionStartIncluding": "26.9.4.1"}
