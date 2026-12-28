@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-28T17:18:09.453", "created": "2026-12-28T17:18:09.453", "criteria": "cpe:2.3:a:microsoft:authentication_library:*:*:*:*:*:node.js:*:*", "lastModified": "2026-12-28T17:18:09.453", "matchCriteriaId": "1014E74B-27C4-44D8-8343-5C754FB6897C", "status": "Active", "versionEndExcluding": "7.2.2"}
