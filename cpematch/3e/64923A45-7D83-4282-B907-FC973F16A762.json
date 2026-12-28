@@ -1,0 +1,1 @@
+{"created": "2026-12-28T14:55:13.117", "criteria": "cpe:2.3:a:apache:camel_kamelets:*:*:*:*:*:*:*:*", "lastModified": "2026-12-28T14:55:13.117", "matchCriteriaId": "64923A45-7D83-4282-B907-FC973F16A762", "status": "Active", "versionEndExcluding": "4.24.0", "versionStartIncluding": "4.4.0"}
