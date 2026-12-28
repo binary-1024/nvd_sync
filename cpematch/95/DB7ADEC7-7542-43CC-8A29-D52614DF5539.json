@@ -1,0 +1,1 @@
+{"created": "2026-12-28T01:49:57.710", "criteria": "cpe:2.3:a:cirrus-link:mqtt_transmission_3_4_x:*:*:*:*:*:ignition:*:*", "lastModified": "2026-12-28T01:49:57.710", "matchCriteriaId": "DB7ADEC7-7542-43CC-8A29-D52614DF5539", "status": "Active", "versionEndIncluding": "3.4.12", "versionStartIncluding": "3.4.6"}

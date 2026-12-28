@@ -1,0 +1,1 @@
+{"created": "2026-12-28T01:49:57.710", "criteria": "cpe:2.3:a:cirrus-link:google_cloud_injector:*:*:*:*:*:ignition:*:*", "lastModified": "2026-12-28T01:49:57.710", "matchCriteriaId": "62B660D0-12AF-4A04-9E7C-6166EB070049", "status": "Active", "versionEndExcluding": "5.0.5", "versionStartIncluding": "5.0.0"}

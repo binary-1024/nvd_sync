@@ -1,0 +1,1 @@
+{"created": "2026-12-28T01:49:57.710", "criteria": "cpe:2.3:a:cirrus-link:azure_injector:*:*:*:*:*:ignition:*:*", "lastModified": "2026-12-28T01:49:57.710", "matchCriteriaId": "C3148F0B-FADC-4784-869A-4A47B5C692B7", "status": "Active", "versionEndExcluding": "4.0.37", "versionStartIncluding": "4.0.17"}
