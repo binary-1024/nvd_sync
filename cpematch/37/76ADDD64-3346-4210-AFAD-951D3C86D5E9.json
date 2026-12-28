@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-28T19:55:50.420", "created": "2026-12-28T19:55:50.420", "criteria": "cpe:2.3:a:rocketsoftware:rocket_terminal_emulator:*:*:*:*:web:*:*:*", "lastModified": "2026-12-28T19:55:50.420", "matchCriteriaId": "76ADDD64-3346-4210-AFAD-951D3C86D5E9", "status": "Active", "versionEndExcluding": "10.3.1.5", "versionStartIncluding": "10.1.0"}
