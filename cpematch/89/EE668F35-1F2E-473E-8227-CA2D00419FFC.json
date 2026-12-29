@@ -1,0 +1,1 @@
+{"created": "2026-12-29T08:53:21.080", "criteria": "cpe:2.3:a:apache:karaf:*:*:*:*:*:*:*:*", "lastModified": "2026-12-29T08:53:21.080", "matchCriteriaId": "EE668F35-1F2E-473E-8227-CA2D00419FFC", "status": "Active", "versionEndExcluding": "4.5.1", "versionStartIncluding": "4.5.0"}
