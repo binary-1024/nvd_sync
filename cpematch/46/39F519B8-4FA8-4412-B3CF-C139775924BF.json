@@ -1,0 +1,1 @@
+{"created": "2026-12-29T18:12:42.187", "criteria": "cpe:2.3:o:arista:danz_monitoring_fabric:*:*:*:*:*:*:*:*", "lastModified": "2026-12-29T18:12:42.187", "matchCriteriaId": "39F519B8-4FA8-4412-B3CF-C139775924BF", "status": "Active", "versionEndIncluding": "8.6.3", "versionStartIncluding": "8.6.0"}
