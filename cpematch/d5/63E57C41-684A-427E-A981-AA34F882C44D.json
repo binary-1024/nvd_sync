@@ -1,0 +1,1 @@
+{"created": "2026-12-29T20:57:39.730", "criteria": "cpe:2.3:a:node-semver_project:node-semver:*:*:*:*:*:*:*:*", "lastModified": "2026-12-29T20:57:39.730", "matchCriteriaId": "63E57C41-684A-427E-A981-AA34F882C44D", "status": "Active", "versionEndExcluding": "6.3.2", "versionStartIncluding": "6.0.0"}
