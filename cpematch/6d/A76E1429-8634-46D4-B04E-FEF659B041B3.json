@@ -1,0 +1,1 @@
+{"created": "2026-12-29T10:06:30.480", "criteria": "cpe:2.3:a:posit:shinychat_for_r:*:*:*:*:*:*:*:*", "lastModified": "2026-12-29T10:06:30.480", "matchCriteriaId": "A76E1429-8634-46D4-B04E-FEF659B041B3", "status": "Active", "versionEndExcluding": "0.5.1", "versionStartIncluding": "0.4.0"}
