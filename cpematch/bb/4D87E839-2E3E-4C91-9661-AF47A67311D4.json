@@ -1,0 +1,1 @@
+{"cpeLastModified": "2026-12-30T08:32:00.980", "created": "2026-12-30T08:32:00.980", "criteria": "cpe:2.3:a:watchguard:agent:*:*:*:*:*:*:*:*", "lastModified": "2026-12-30T08:32:00.980", "matchCriteriaId": "4D87E839-2E3E-4C91-9661-AF47A67311D4", "status": "Active", "versionEndExcluding": "1.25.15.0000", "versionStartIncluding": "0"}
