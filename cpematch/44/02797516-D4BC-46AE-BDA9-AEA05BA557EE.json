@@ -1,1 +1,1 @@
-{"cpeLastModified": "2026-12-30T18:52:54.893", "created": "2026-12-30T18:52:54.893", "criteria": "cpe:2.3:a:digitalbazaar:forge:1.4.5:*:*:*:*:node.js:*:*", "lastModified": "2026-12-30T18:53:07.053", "matchCriteriaId": "02797516-D4BC-46AE-BDA9-AEA05BA557EE", "status": "Inactive"}
+{"cpeLastModified": "2026-12-30T22:11:57.483", "created": "2026-12-30T18:52:54.893", "criteria": "cpe:2.3:a:digitalbazaar:forge:1.4.5:*:*:*:*:node.js:*:*", "lastModified": "2026-12-30T22:11:57.483", "matchCriteriaId": "02797516-D4BC-46AE-BDA9-AEA05BA557EE", "status": "Active"}
