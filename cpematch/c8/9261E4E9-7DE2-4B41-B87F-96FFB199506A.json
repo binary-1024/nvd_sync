@@ -1,0 +1,1 @@
+{"created": "2026-12-31T08:25:55.610", "criteria": "cpe:2.3:a:auth0:go-jwt-middleware:*:*:*:*:*:*:*:*", "lastModified": "2026-12-31T08:25:55.610", "matchCriteriaId": "9261E4E9-7DE2-4B41-B87F-96FFB199506A", "status": "Active", "versionEndExcluding": "3.4.1", "versionStartIncluding": "3.1.0"}
