@@ -1,0 +1,1 @@
+{"created": "2026-12-30T23:11:40.530", "criteria": "cpe:2.3:a:apache:airflow_providers_huggingface:*:*:*:*:*:*:*:*", "lastModified": "2026-12-30T23:11:40.530", "matchCriteriaId": "E1002EDF-423E-45CB-B717-E97ACF50AAA4", "status": "Active", "versionEndExcluding": "0.1.1"}
