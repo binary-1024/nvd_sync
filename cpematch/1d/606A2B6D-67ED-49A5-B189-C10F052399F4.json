@@ -1,0 +1,1 @@
+{"created": "2026-12-31T14:20:47.193", "criteria": "cpe:2.3:a:openvpn:openvpn:*:*:*:*:*:*:*:*", "lastModified": "2026-12-31T14:20:47.193", "matchCriteriaId": "606A2B6D-67ED-49A5-B189-C10F052399F4", "status": "Active", "versionEndExcluding": "2.7.10", "versionStartIncluding": "2.7_alpha1"}
