@@ -1,0 +1,1 @@
+{"created": "2027-01-01T07:20:00.877", "criteria": "cpe:2.3:a:graylog:graylog:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T07:20:00.877", "matchCriteriaId": "974BCB42-58B0-4804-A339-D77E80E0305E", "status": "Active", "versionEndExcluding": "7.1.9", "versionStartIncluding": "7.1.0"}

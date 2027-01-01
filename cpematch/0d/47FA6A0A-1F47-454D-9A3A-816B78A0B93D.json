@@ -1,0 +1,1 @@
+{"created": "2027-01-01T07:15:07.503", "criteria": "cpe:2.3:a:hasura:graphql_engine:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T07:15:07.503", "matchCriteriaId": "47FA6A0A-1F47-454D-9A3A-816B78A0B93D", "status": "Active", "versionEndExcluding": "v2026.07.15", "versionStartIncluding": "v2024.11.05"}
