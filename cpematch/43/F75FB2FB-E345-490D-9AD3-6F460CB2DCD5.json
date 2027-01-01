@@ -1,0 +1,1 @@
+{"created": "2026-12-31T23:58:47.477", "criteria": "cpe:2.3:a:nodejs:nodejs:*:*:*:*:*:*:*:*", "lastModified": "2026-12-31T23:58:47.477", "matchCriteriaId": "F75FB2FB-E345-490D-9AD3-6F460CB2DCD5", "status": "Active", "versionEndExcluding": "26.15.1", "versionStartIncluding": "26.0.0"}
