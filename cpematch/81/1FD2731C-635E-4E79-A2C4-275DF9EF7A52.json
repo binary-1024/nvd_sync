@@ -1,0 +1,1 @@
+{"created": "2027-01-01T11:51:56.907", "criteria": "cpe:2.3:a:ribose:rnp:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T11:51:56.907", "matchCriteriaId": "1FD2731C-635E-4E79-A2C4-275DF9EF7A52", "status": "Active", "versionEndExcluding": "0.19.0", "versionStartExcluding": "0.18.1"}
