@@ -1,0 +1,1 @@
+{"created": "2027-01-01T03:17:41.660", "criteria": "cpe:2.3:a:mongodb:spark_connector:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T03:17:41.660", "matchCriteriaId": "74395E15-B977-4966-9E0D-25E12C2BFAF5", "status": "Active", "versionEndExcluding": "11.1.1"}
