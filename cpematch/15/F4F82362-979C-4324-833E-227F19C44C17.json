@@ -1,0 +1,1 @@
+{"created": "2027-01-01T05:54:15.250", "criteria": "cpe:2.3:a:eclipse:vertx_web:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T05:54:15.250", "matchCriteriaId": "F4F82362-979C-4324-833E-227F19C44C17", "status": "Active", "versionEndExcluding": "5.2.5", "versionStartIncluding": "5.0.0"}
