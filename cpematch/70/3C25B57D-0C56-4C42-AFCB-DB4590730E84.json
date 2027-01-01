@@ -1,0 +1,1 @@
+{"created": "2027-01-01T16:50:08.867", "criteria": "cpe:2.3:a:phoenixframework:phoenix_live_view:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T16:50:08.867", "matchCriteriaId": "3C25B57D-0C56-4C42-AFCB-DB4590730E84", "status": "Active", "versionEndExcluding": "1.0.22", "versionStartIncluding": "1.0.10"}
