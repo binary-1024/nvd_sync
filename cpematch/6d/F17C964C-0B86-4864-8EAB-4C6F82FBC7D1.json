@@ -1,0 +1,1 @@
+{"created": "2027-01-01T19:19:29.663", "criteria": "cpe:2.3:a:lfprojects:agentgateway:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T19:19:29.663", "matchCriteriaId": "F17C964C-0B86-4864-8EAB-4C6F82FBC7D1", "status": "Active", "versionEndExcluding": "1.8.0", "versionStartIncluding": "1.7.0-alpha.1"}

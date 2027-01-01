@@ -1,0 +1,1 @@
+{"created": "2027-01-01T19:49:09.447", "criteria": "cpe:2.3:a:webform_project:webform:*:*:*:*:*:drupal:*:*", "lastModified": "2027-01-01T19:49:09.447", "matchCriteriaId": "D799BD8C-2850-4633-9DB1-D1CA854133C8", "status": "Active", "versionEndExcluding": "6.x-2.13", "versionStartIncluding": "6.x-2.0"}
