@@ -1,0 +1,1 @@
+{"created": "2027-01-01T23:28:10.767", "criteria": "cpe:2.3:a:solace:pubsub\\+:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T23:28:10.767", "matchCriteriaId": "CDA2FC02-8478-465C-B020-F73705AAF493", "status": "Active", "versionEndExcluding": "10.8.1.638", "versionStartIncluding": "9.4.0.78"}

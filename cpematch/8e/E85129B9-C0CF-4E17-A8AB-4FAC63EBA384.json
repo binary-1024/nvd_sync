@@ -1,0 +1,1 @@
+{"created": "2027-01-01T23:28:10.767", "criteria": "cpe:2.3:a:solace:pubsub\\+:*:*:*:*:*:*:*:*", "lastModified": "2027-01-01T23:28:10.767", "matchCriteriaId": "E85129B9-C0CF-4E17-A8AB-4FAC63EBA384", "status": "Active", "versionEndExcluding": "10.25.0.435", "versionStartIncluding": "10.9"}
