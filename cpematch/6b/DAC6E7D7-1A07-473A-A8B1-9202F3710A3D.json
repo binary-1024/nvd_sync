@@ -1,0 +1,1 @@
+{"cpeLastModified": "2027-01-02T10:03:34.997", "created": "2027-01-02T10:03:34.997", "criteria": "cpe:2.3:a:arangodb:arangodb:*:*:*:*:*:*:*:*", "lastModified": "2027-01-02T10:03:34.997", "matchCriteriaId": "DAC6E7D7-1A07-473A-A8B1-9202F3710A3D", "status": "Active", "versionEndExcluding": "3.12.10", "versionStartIncluding": "3.12.0"}
